@@ -1,4 +1,4 @@
-Video Game Sales Analysis
+## Video Game Sales Analysis
 
 Welcome to the **Video Game Sales Analysis** project. This project explores 16,598 video game records to identify trends in game sales, platforms, genres, publishers, and regional performance using Python.
 
